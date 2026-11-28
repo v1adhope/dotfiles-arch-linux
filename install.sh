@@ -175,7 +175,7 @@ CONFIGS=()
 #GPU/2D/3D rendering # Hardware video acceleration x64
 #PKGLIST+=(amd-ucode mesa lib32-mesa vulkan-radeon lib32-vulkan-radeon \
 #          vulkan-icd-loader lib32-vulkan-icd-loader xf86-video-amdgpu \
-#          libva-mesa-driver mesa-vdpau amdgpu-fan)
+#          libva-mesa-driver mesa-vdpau amdgpu-fan rocm-opencl-runtime clinfo)
 
 # Intel CPU only build (optional)
 #PKGLIST+=(mesa lib32-mesa vulkan-intel lib32-vulkan-intel itel-media-driver libva-utils)
@@ -207,7 +207,7 @@ CONFIGS=()
 #CONFIGS+=(hypr fuzzel waybar mako satty)
 
 # Software
-#PKGLIST+=(firefox telegram-desktop keepassxc qbittorrent \
+#PKGLIST+=(firefox telegram-desktop qbittorrent \
 #          obsidian syncthing syncthingtray libreoffice-still imv mpv sioyek-git obs-studio krusader)
 #CONFIGS+=(mpv imv sioyek)
 
@@ -231,13 +231,16 @@ CONFIGS=()
 
 #PKGLIST+=(dotnet-host dotnet-runtime dotnet-sdk aspnet-runtime aspnet-targeting-pack)
 
-#PKGLIST+=(apache testssl.sh insomnia postgresql-libs go-task gorelease dbeaver \
+#PKGLIST+=(apache insomnia postgresql-libs go-task gorelease dbeaver \
 #         insomnia-bin opencode)
+
+# Security
+#PKGLIST+=(john hashcat hcxtools keepassxc testssl.sh aircrack-ng wireshark-qt nmap v2ray)
 
 # Other tools
 #PKGLIST+=(mesa-utils vulkan-tools nvtop xorg-xeyes  \
 #          smbclient pacman-contrib ninja cups samsung-unified-driver-printer \
-#          ffmpegthumbnailer ascii rsync tldr love tree bind v2ray)
+#          ffmpegthumbnailer ascii rsync tldr love tree bind traceroute)
 
 # See https://wiki.archlinux.org/title/Java#Switching_between_JVM for switching between
 #PKGLIST+=(jre8-openjdk jdk-openjdk)

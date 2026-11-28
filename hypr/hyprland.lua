@@ -109,7 +109,7 @@ local screenLocker = "hyprlock"
 local appLauncher = "fuzzel"
 
 -- stylua: ignore
-local makeScreenshot = 'grim -g "$(slurp -o)" -t ppm - | satty --filename - --output-filename "$XDG_PICTURES_DIR/$(date "+%Y%m%d_%Hh%Mm%Ss_satty").png"'
+local makeScreenshot = 'grim -g "$(slurp -o)" -t ppm - | GDK_BACKEND=x11 satty --filename - --output-filename "$XDG_PICTURES_DIR/$(date "+%Y%m%d_%Hh%Mm%Ss_satty").png"'
 
 local gracefulExit = 'command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch "hl.dsp.exit()"'
 
