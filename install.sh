@@ -416,3 +416,6 @@ function create_BtH_cfg_link {
 #cat mimetype/.config/mimeapps.list > $HOME/.config/mimeapps.list
 
 # TODO: Add v2rayA isntallation
+
+# === Manual installations ===
+# Ladybird: https://ladybird.org/download/#linux-pacman
